@@ -1,17 +1,27 @@
-# splitbill-api
+# SplitBill API
 
-FastAPI backend for SplitBill.
+FastAPI service for Mission 01: Online Preliminary Round.
 
-## Setup
+## Tech Stack
+- Python 3.12+
+- FastAPI + Uvicorn
+- Pydantic v2
+- Pytest + HTTPX
+
+## Setup & Run
 
 ```bash
-uv sync
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}
 ```
 
-## Run
+## Tests
 
 ```bash
-uv run fastapi dev main.py
+pytest
 ```
 
-Docs: http://127.0.0.1:8000/docs
+## AI Tools Used
+- Antigravity (code scaffolding, testing, GitHub setup)
